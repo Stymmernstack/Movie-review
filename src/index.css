@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "tailwindcss";
+
+/* Additional custom styles for a dark theme */
+body {
+  background-color: grey;
+  color: #a0aec0;
+  font-family: Arial, sans-serif;
+  justify-items: center;
+ 
+}
